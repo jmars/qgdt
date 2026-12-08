@@ -1,7 +1,7 @@
 /-!
 # Qgdt — quantum guarded domain theory on the Care Calculus
 
-Built on `Dcare` (coglib v1.4.0): the guarded kernel
+Built on `Dcare` (coglib v1.3.1): the guarded kernel
 (`Dcare.Kernel.Guarded`) is the substrate; nothing here weakens a kernel law.
 -/
 namespace Qgdt
