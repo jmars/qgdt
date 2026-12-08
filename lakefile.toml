@@ -6,6 +6,7 @@ defaultTargets = ["Qgdt"]
 name = "Dcare"
 git = "https://github.com/jmars/coglib.git"
 rev = "v1.3.1"
+subDir = "lean"
 
 [[lean_lib]]
 name = "Qgdt"
